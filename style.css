@@ -1,0 +1,719 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: color-mix(in srgb, midnightblue 45%, black);
+  color: whitesmoke;
+}
+
+img {
+  max-width: 100%;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 16px 48px;
+}
+
+.logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  margin-left: 0;
+  padding: 0;
+}
+
+.logo-go {
+  color: gold;
+}
+
+.nav a {
+  position: relative;
+  color: gainsboro;
+  text-decoration: none;
+  padding: 8px 4px;
+  margin-left: 24px;
+}
+
+.hero {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+
+  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Table_Mountain_DanieVDM.jpg?width=1600");
+  background-position: center;
+  background-color: dimgray;
+  background-blend-mode: multiply;
+
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+}
+
+.hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 52px;
+  color: white;
+  max-width: 760px;
+  margin: 0 0 24px;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.search input {
+  min-width: 300px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+}
+
+.search button {
+  background: gold;
+  color: midnightblue;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.content h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  margin: 0 0 16px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.chip {
+  background: transparent;
+  color: whitesmoke;
+  border: 1px solid slategray;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.chip.active {
+  background: gold;
+  color: midnightblue;
+  border-color: gold;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: darkslategray;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-body h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  margin: 0;
+}
+
+.card-body p {
+  color: lightgray;
+  font-size: 14px;
+  margin: 6px 0 0;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px;
+  color: lightgray;
+
+  font-size: 14px;
+}
+
+.map-section {
+  margin-top: 48px;
+}
+
+.map-section iframe {
+  width: 100%;
+  height: 360px;
+  border: none;
+  border-radius: 16px;
+}
+
+.plan {
+  margin-top: 48px;
+  background: darkslategray;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+}
+
+.btn {
+  background: gold;
+  color: midnightblue;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.card-body a {
+  color: gold;
+  text-decoration: none;
+}
+
+.province-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  margin: 0 0 24px;
+}
+
+.layout {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.sidebar {
+  flex: 0 0 220px;
+}
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rows {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  background: darkslategray;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.row img {
+  width: 240px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.row-body {
+  padding: 16px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.row-body h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  margin: 0;
+}
+
+.row-body p {
+  color: lightgray;
+  margin: 6px 0 12px;
+}
+
+.back {
+  color: gold;
+  text-decoration: none;
+}
+
+.meta {
+  color: lightgray;
+  margin: 0 0 16px;
+}
+
+.hero-img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.about {
+  max-width: 720px;
+  line-height: 1.6;
+  margin-top: 24px;
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  color: whitesmoke;
+  border: 1px solid whitesmoke;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn.small {
+  padding: 8px 16px;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.row-body .btn.small {
+  margin-left: 8px;
+}
+
+.btn.remove {
+  background: transparent;
+  color: gold;
+  border: 1px solid gold;
+  margin-left: 8px;
+}
+
+#clear-trip {
+  margin-top: 24px;
+}
+
+.planner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-end;
+  margin-bottom: 32px;
+}
+
+.planner label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: lightgray;
+}
+
+.planner select {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  min-width: 200px;
+}
+
+.route-card {
+  background: darkslategray;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.route-card h2 {
+  margin: 0 0 8px;
+}
+
+.route-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.route-option {
+  flex: 1;
+  min-width: 200px;
+  background: color-mix(in srgb, midnightblue 45%, black);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.places-title {
+  font-family: "Poppins", sans-serif;
+  margin: 0 0 16px;
+}
+
+.card-body a.btn {
+  color: midnightblue;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, gold, orangered, gold);
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gradient-text {
+    animation: none;
+  }
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    300px circle at var(--x, 50%) var(--y, 50%),
+    color-mix(in srgb, gold 25%, transparent),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  background:
+    radial-gradient(
+      circle at 30% 40%,
+      color-mix(in srgb, gold 30%, transparent),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 70% 60%,
+      color-mix(in srgb, deepskyblue 30%, transparent),
+      transparent 40%
+    );
+  animation: drift 12s ease-in-out infinite alternate;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes drift {
+  to {
+    transform: translate(8%, 6%) rotate(8deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::before {
+    animation: none;
+  }
+}
+
+.marquee {
+  overflow: hidden;
+  background: color-mix(in srgb, midnightblue 45%, black);
+  border-top: 1px solid slategray;
+  border-bottom: 1px solid slategray;
+  padding: 16px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 30s linear infinite;
+}
+
+.marquee-track span {
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: whitesmoke;
+  padding: 0 24px;
+  white-space: nowrap;
+}
+
+.marquee-track span::after {
+  content: "\2022";
+  color: gold;
+  margin-left: 48px;
+}
+
+@keyframes scroll-left {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+.curtain {
+  position: fixed;
+  inset: 0;
+  background: color-mix(in srgb, midnightblue 45%, black);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: gold;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.nav a:hover {
+  color: white;
+}
+
+.nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.nav a.current {
+  color: gold;
+}
+
+.nav a.current::after {
+  transform: scaleX(1);
+}
+
+.nav a.nav-cta {
+  background: gold;
+  color: midnightblue;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-weight: 600;
+}
+
+.nav a.nav-cta::after {
+  display: none;
+}
+
+.nav a.nav-cta:hover {
+  background: orange;
+  color: midnightblue;
+}
+
+.nav a.logo::after {
+  display: none;
+}
+
+.nav a.logo,
+.nav a.logo.current,
+.nav a.logo:hover {
+  color: white;
+}
+
+.nav a.logo .logo-go {
+  color: gold;
+}
+
+@media (max-width: 600px) {
+  .nav {
+    padding: 16px 24px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .province-title {
+    font-size: 30px;
+  }
+
+  .search input {
+    min-width: 200px;
+    width: 100%;
+  }
+
+  .row img {
+    width: 100%;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 4px;
+    padding-top: 8px;
+  }
+
+  .nav nav.open {
+    display: flex;
+  }
+
+  .nav nav a {
+    margin: 0;
+    padding: 12px 4px;
+    font-size: 18px;
+  }
+
+  .nav a.nav-cta {
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  .chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .chip {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .sidebar {
+    flex: 1 1 100%;
+  }
+
+  .filters {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .content {
+    padding: 24px 16px;
+  }
+
+  .hero {
+    min-height: 340px;
+    padding: 16px;
+  }
+
+  .marquee-track span {
+    font-size: 16px;
+  }
+
+  .route-option {
+    min-width: 100%;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .search input,
+  .search button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .content h2 {
+    font-size: 24px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .row img {
+    height: 200px;
+  }
+
+  .chip,
+  .btn {
+    min-height: 44px;
+  }
+
+  .btn.small {
+    padding: 10px 16px;
+  }
+
+  .row-body .btn.small,
+  .btn.remove {
+    margin-left: 0;
+    margin-right: 8px;
+  }
+
+  .planner label,
+  .planner select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .route-card {
+    padding: 16px;
+  }
+
+  .hero-img {
+    max-height: 260px;
+  }
+
+  .map-section iframe {
+    height: 280px;
+  }
+
+  .plan {
+    padding: 24px 16px;
+  }
+}

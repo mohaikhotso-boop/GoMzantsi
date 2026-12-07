@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Province | GoMzantsi</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.css"
+    />
+  </head>
+  <body>
+    <header class="nav">
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+        Menu
+      </button>
+      <a class="logo" href="index.html"
+        ><span class="logo-go">Go</span>Mzantsi</a
+      >
+      <nav>
+        <a href="index.html">Destinations</a>
+        <a href="index.html#attractions">Top attractions</a>
+        <a href="index.html#map">Map</a>
+        <a class="nav-cta" href="planner.html">Plan a trip</a>
+        <a href="trip.html">My trip</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <h1 id="province-title" class="province-title"></h1>
+      <div class="layout">
+        <aside class="sidebar">
+          <h3>Filter</h3>
+          <div class="filters">
+            <button class="chip active">All</button>
+            <button class="chip">Nature</button>
+            <button class="chip">Beaches</button>
+            <button class="chip">Wildlife</button>
+            <button class="chip">History</button>
+            <button class="chip">Shopping</button>
+            <button class="chip">Dams</button>
+          </div>
+        </aside>
+        <div class="rows" id="rows"></div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Photos from Wikimedia Commons, used under Creative Commons licenses. The
+        photogapher of each photo on its Wikimedia Commons page.
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+    <script src="data.js"></script>
+    <script src="trip.js"></script>
+    <script src="motion.js"></script>
+    <script src="province.js"></script>
+  </body>
+</html>
